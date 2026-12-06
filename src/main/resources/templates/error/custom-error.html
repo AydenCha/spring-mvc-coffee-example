@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Error Page</title>
+</head>
+<body>
+    <h1>오류 발생</h1>
+    <p><strong>상태 코드:</strong> <span th:text="${status}">400</span></p>
+    <p><strong>오류 유형:</strong> <span th:text="${error}">Error Type</span></p>
+    <p><strong>메시지:</strong> <span th:text="${message}">Error Message</span></p>
+    <p><strong>요청 경로:</strong> <span th:text="${path}">/url/path</span></p>
+
+    <hr>
+    <a href="/">홈으로 돌아가기</a>
+</body>
+</html>

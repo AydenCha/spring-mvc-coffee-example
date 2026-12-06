@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>회원 등록 폼</title>
+</head>
+<body>
+    <h1>회원 등록</h1>
+    <form th:action="@{/v1/members/form}" method="post">
+        <p>Email: <input type="text" name="email"></p>
+        <p>Name: <input type="text" name="name"></p>
+        <p>Phone: <input type="text" name="phone"></p>
+        <button type="submit">등록</button>
+    </form>
+</body>
+</html>
