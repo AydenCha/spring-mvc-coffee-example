@@ -4,14 +4,16 @@ import java.util.Map;
 
 import com.springboot.member.dto.MemberResponse;
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.client.HttpClientErrorException;
 import org.springframework.web.client.RestClient;
 
-@RestController
+@Controller
+@ResponseBody
 @RequestMapping("/api/v1/client")
 public class MemberClientController {
 
